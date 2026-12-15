@@ -8,7 +8,8 @@ const LIVE = process.env['LAV_SMOKE'] === '1';
  * These read the chain, so they are off by default. They prove the method names and the decoders against a receipt
  * that is deployed, which is the whole reason the package is written against the ABI rather than against the site.
  */
-describe.runIf(LIVE)('live staking receipt', () => {
+const suite = LIVE ? describe : describe.skip;
+suite('live staking receipt', () => {
   const client = createPublicClient({ chain: base, transport: http() });
   const receipt = BASE_ADDRESSES.stakeReceipt;
   const tokenId = 4n;
