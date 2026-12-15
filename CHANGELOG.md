@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.0
+## 0.1.0
 
 * Split by chain into two packages. This one carries Base: lavBNKR staking receipts and their renderer only.
 * Every read resolves one block and pins its calls to it; the header it verifies is the header it reports.
