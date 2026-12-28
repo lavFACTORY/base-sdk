@@ -17,8 +17,8 @@ export type ReceiptClient = {
 /**
  * The Base client: lavBNKR staking receipts and the renderer that draws them.
  *
- * This package is Base only. Nothing from Robinhood Chain is reachable from it, so a Base application cannot
- * pull a vault or an adapter into its bundle by accident.
+ * This package is Base only. Nothing from another chain is reachable from it, so a Base application cannot
+ * pull anything off a second chain into its bundle by accident.
  */
 export function createReceiptClient(config: ReceiptClientConfig): ReceiptClient {
   const publicClient =

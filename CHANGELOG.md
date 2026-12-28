@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+* Remove non-Base chain and third-party launchpad references from README and client JSDoc.
+* Align SlippageError comment wording with protocol terminology.
+
 ## 0.1.0
 
 * Split by chain into two packages. This one carries Base: lavBNKR staking receipts and their renderer only.

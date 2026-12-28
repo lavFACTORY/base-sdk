@@ -3,8 +3,8 @@
 Typed TypeScript client for **lavBNKR**, the staking receipt for BNKR on Base. It reads a receipt and its position
 straight from the chain, and it builds the transactions that stake, harvest, start an exit, cancel one and close.
 
-Base only. Vaults and PONS adapters live in a separate package, `@lavfactory/rhc-sdk`, on Robinhood Chain, so a
-Base application never pulls them into its bundle or into its autocomplete.
+Base only. The package carries Base contracts and nothing else, so a Base application never pulls a second
+chain into its bundle or into its autocomplete.
 
 ## Install
 
@@ -88,8 +88,8 @@ For an exact number read `position` and pin a block.
 * **No autonomous yield.** The receipt branch is a staking position, not a yield product. `claimFor` is
   permissionless, so a keeper is optional and the holder never has to press it, but nobody is paid to press it.
 * **No fee claim.** `LavStakeReceipt` takes no fee from a position: the yield belongs to the holder's account.
-* **No PONS, no vaults.** Those are Robinhood Chain, in a different package. Mixing them here would put a second
-  chain into a Base bundle.
+* **One chain only.** Everything this package reads is on Base. A second chain in the same package would end up
+  in every Base bundle that installs it.
 
 ## Numbers stay raw
 
@@ -137,4 +137,4 @@ licence.
 
 ## Status
 
-Version 0.1.0. Author: lavFACTORY.
+Version 0.1.1. Author: lavFACTORY.

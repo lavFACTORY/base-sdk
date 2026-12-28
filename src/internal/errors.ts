@@ -30,7 +30,7 @@ export class CardFormatError extends LavSdkError {
   }
 }
 
-/// A simulated payout came out below the caller's floor, or below what the position reports.
+/// A simulated payout came out below the caller's minimum output bound, or below what the position reports.
 export class SlippageError extends LavSdkError {
   readonly leg: 'body' | 'yield';
   readonly got: bigint;
